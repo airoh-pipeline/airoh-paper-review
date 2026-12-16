@@ -1,0 +1,6 @@
+# invoke.yaml
+
+# `invoke verify` settings — all optional.
+verify:
+  skip_checks: []
+  ignore_paths: []
