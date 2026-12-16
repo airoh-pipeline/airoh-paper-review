@@ -5,9 +5,6 @@ description = "Private review records of a paper: co-authors, emails, feedback"
 requires-python = ">=3.11"
 dependencies = [
     "invoke>=2.0",
-    "airoh>=0.7.0",
+    "airoh>=0.8.0",
 ]
 
-# Prototype: airoh's paper-family modules are not released yet.
-[tool.uv.sources]
-airoh = { path = "../airoh", editable = true }
