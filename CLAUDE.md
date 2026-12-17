@@ -36,3 +36,7 @@ uv run invoke verify                                        # run before committ
 ## Adding feedback
 
 One row per piece of feedback in `feedback/feedback_log.csv`, with the next free id of its round (`R2-001`, `R2-002`…). Allowed values are in `feedback/README.md`. Update the row as it moves from `new` to `done` or `wont-do`.
+
+## Skills
+
+`.claude/skills/init-airoh-paper-review` sets up a review repository from this template: it confirms the repository is private, fills the study's name, and optionally opens a co-author round. The paper hub's `init-airoh-paper` calls it. Each skill exists as a directory (the source you edit) and a `.zip`. **Re-zip after editing a skill:** `cd .claude/skills && zip -qr <name>.zip <name> -x '*/.*'`.

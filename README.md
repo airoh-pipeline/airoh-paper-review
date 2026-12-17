@@ -6,6 +6,10 @@
 - Corrections are made in the hub or in a component, never here. A row of the feedback log records what was done and where (`commit_or_pr`).
 - `invoke verify` here fails if the GitHub remote is not private.
 
+## Set up
+
+Open [Claude Code](https://claude.ai/code) here and run `/init-airoh-paper-review`: it checks that the repository is private before anything personal goes in. When the repository belongs to a paper hub, the hub's `/init-airoh-paper` runs it for you.
+
 ## Layout
 
 | Path | Content |
